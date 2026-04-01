@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🔬 Breast Cancer Classification — Wisconsin Diagnostic Dataset (WDBC)
 
 A complete Machine Learning pipeline for classifying breast cancer tumors as **Malignant** or **Benign** using the Wisconsin Diagnostic Breast Cancer (WDBC) dataset. This project was developed as part of the DAMO510 course (Winter 2026) and covers the full data science workflow: EDA, preprocessing, model training, hyperparameter tuning, and evaluation.
@@ -241,4 +240,4 @@ pip install pandas numpy matplotlib seaborn scipy scikit-learn
 ## 📄 License
 
 This project is for educational purposes only.
->>>>>>> ce882a0b2c91f2588495795d64324aab76d48091
+
