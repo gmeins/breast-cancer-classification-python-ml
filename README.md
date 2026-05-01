@@ -1,27 +1,26 @@
-# 🔬 Breast Cancer Classification — Wisconsin Diagnostic Dataset (WDBC)
+#  Breast Cancer Classification — Wisconsin Diagnostic Dataset (WDBC)
 
-A complete Machine Learning pipeline for classifying breast cancer tumors as **Malignant** or **Benign** using the Wisconsin Diagnostic Breast Cancer (WDBC) dataset. This project was developed as part of the DAMO510 course (Winter 2026) and covers the full data science workflow: EDA, preprocessing, model training, hyperparameter tuning, and evaluation.
+A coplete Machine Learning pipeline for classifying breast cancer tumors as **Malignant** or **Benign** using the Wisconsin Diagnostic Breast Cancer (WDBC) dataset. This project was developed as part of the DAMO510 course (Winter 2026) and covers the full data science workflow: EDA, preprocessing, model training, hyperparameter tuning, and evaluation.
 
 ---
-
-## 📌 Overview
+##  Overview
 
 Breast cancer is one of the most common cancers worldwide. Early and accurate diagnosis is critical. This project builds and compares four classification models to predict whether a tumor is malignant (M) or benign (B) based on 30 numeric features extracted from digitized images of fine needle aspirate (FNA) of breast masses.
 
 ---
 
-## ✨ Project Highlights
+##  Project Highlights
 
-- 📊 **Exploratory Data Analysis (EDA)** — class distribution, outlier analysis, descriptive statistics
-- 🔄 **Preprocessing Pipeline** — Label Encoding, Stratified Train/Test Split (80/20), StandardScaler
-- 🤖 **4 Classification Models** trained and optimized with GridSearchCV
-- 📈 **ROC Curve Comparison** across all models
-- 🏆 **Key metric: Recall** — minimizing false negatives is critical in medical diagnosis
-- 📁 **Clean dataset exported** as `Cleaned_WDBC_Dataset_final.csv`
+-  **Exploratory Data Analysis (EDA)** — class distribution, outlier analysis, descriptive statistics
+- **Preprocessing Pipeline** — Label Encoding, Stratified Train/Test Split (80/20), StandardScaler
+- **4 Classification Models** trained and optimized with GridSearchCV
+-  **ROC Curve Comparison** across all models
+-  **Key metric: Recall** — minimizing false negatives is critical in medical diagnosis
+-  **Clean dataset exported** as `Cleaned_WDBC_Dataset_final.csv`
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Tool | Purpose |
 |------|---------|
@@ -35,7 +34,7 @@ Breast cancer is one of the most common cancers worldwide. Early and accurate di
 
 ---
 
-## 🤖 Models Trained
+##  Models Trained
 
 | Model | Tuning Method |
 |-------|-------------|
@@ -47,7 +46,7 @@ Breast cancer is one of the most common cancers worldwide. Early and accurate di
 
 ---
 
-## 📊 Evaluation Metrics
+##  Evaluation Metrics
 
 Each model was evaluated using:
 - **Accuracy** — overall correctness
